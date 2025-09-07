@@ -1,0 +1,50 @@
+/kill
+/ncp version
+/kill
+/whisper _YTD_ tysm
+/w _YTD_ im gonna get to highway before going on ely
+/w _YTD_ so swag
+/w _YTD_ ye i have wurst on for goto
+//ignore
+/mocap
+/mocap recording start
+/mocap scenes add 5min
+/mocap playing start .5min
+/mocap recording stop
+/mocap recording save 1
+/mocap scenes addTo .5min 1
+/mocap playing start .5min
+/mocap recording start
+/mocap playing list
+/mocap recording stop
+/mocap recording save 2
+/mocap scenes addTo .5min 2
+/mocap playing start .5min
+/mocap recording start
+/gamerule keepInventory true
+/mocap recording stop
+/mocap recording save 3
+/mocap scenes addTo .5min 3
+/mocap playing start .5min
+/mocap recording start
+/mocap recording stop
+/mocap recording save
+/mocap recording save 4
+/mocap scenes addTo .5min 4
+/mocap playing start .5min
+/mocap recording save 5
+/function time:setup
+/function time:start
+/function time:loop/loop
+/scoreboard objectives setdisplay sidebar timers
+/scoreboard players set loop timers 10000
+/party create
+/respawn
+/help
+/discord
+/realm
+/soawn
+/spawn
+/register
+/register nico nico
+/register cinnamongold cinnamongold
